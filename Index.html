@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PlaylistMe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0b0f1a;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0b0f1a, #111a2e);
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 70px;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #b3b3b3;
+  max-width: 700px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 22px;
+  background: linear-gradient(90deg, #6c5ce7, #00d084);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #121a2b;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 12px;
+  border: 1px solid #1f2a44;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: none;
+  background: #0f1626;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #070a12;
+  font-size: 12px;
+  color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>PlaylistMe</h1>
+  <p>Submit your music, get discovered, and grow your audience through playlist opportunities and music marketing tools.</p>
+
+  <a class="btn" href="#pay">Pay & Submit Song</a>
+  <a class="btn" href="#submit">Submit Form</a>
+</header>
+
+<section class="section">
+  <h2>How It Works</h2>
+  <div class="card">1. Pay for submission</div>
+  <div class="card">2. Submit your song details</div>
+  <div class="card">3. We review your track</div>
+  <div class="card">4. Playlist discovery opportunities</div>
+</section>
+
+<section class="section" id="pay">
+  <h2>Payment</h2>
+
+  <div class="card">
+    Basic Submission — $10<br><br>
+    Priority Review — $25<br><br>
+    Promo Push — $50<br><br>
+
+    <!-- STRIPE OR PAYPAL LINK -->
+    <a class="btn" href="https://buy.stripe.com/REPLACE_THIS_LINK">
+      Pay Now & Submit Music
+    </a>
+
+    <p style="font-size:12px; margin-top:10px;">
+      After payment, you will be redirected to submit your song.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="submit">
+  <h2>Submit Your Song</h2>
+
+  <div class="card">
+    <p>Use the form below OR Google Form (recommended for tracking).</p>
+
+    <input type="text" placeholder="Artist Name">
+    <input type="email" placeholder="Email">
+    <input type="text" placeholder="Song Link (Spotify / YouTube)">
+    <input type="text" placeholder="Genre">
+    <textarea placeholder="Mood / Description"></textarea>
+
+    <button class="btn" onclick="alert('Connect this to Google Forms for tracking')">
+      Submit (Demo)
+    </button>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Digital Products</h2>
+
+  <div class="card">Playlist Pitch Templates — $9</div>
+  <div class="card">Release Checklist — $12</div>
+  <div class="card">Social Growth Kit — $19</div>
+  <div class="card">Spotify Growth Guide — $29</div>
+</section>
+
+<section class="section">
+  <h2>Membership</h2>
+
+  <div class="card">
+    $10–$25/month<br><br>
+    Includes:
+    <ul>
+      <li>Playlist opportunities list</li>
+      <li>Curator contacts</li>
+      <li>Marketing templates</li>
+      <li>Monthly strategies</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Track Your Submission</h2>
+  <div class="card">
+    Enter your email to check status (connect later to Firebase/Supabase)
+  </div>
+</section>
+
+<footer>
+  PlaylistMe<br>
+  We do not guarantee playlist placement or streams. Growth depends on music quality and marketing.
+</footer>
+
+</body>
+</html>
